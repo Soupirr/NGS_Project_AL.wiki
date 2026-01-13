@@ -41,3 +41,5 @@ This Wiki documents the entire project using a reproducible scientific approach.
 - a description of the bioinformatics methods and tools used,
 - an interpretation of the results obtained,
 - a conclusion on the methodological and biological issues associated with the project.
+
+The ultimate goal is to demonstrate an understanding of NGS data, bioinformatics tools, and the biological mechanisms underlying the adaptation of E. faecium to human serum.

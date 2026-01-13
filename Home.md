@@ -32,3 +32,7 @@ In this project, we reuse public data associated with the study in order to repr
 - aligning RNA-seq reads to the assembled genome,
 - quantifying gene expression,
 - performing an analysis of the bacterium's resistance genes.
+
+## Wiki Organization
+
+This Wiki documents the entire project using a reproducible scientific approach. It includes:

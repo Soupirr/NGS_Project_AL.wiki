@@ -36,3 +36,8 @@ In this project, we reuse public data associated with the study in order to repr
 ## Wiki Organization
 
 This Wiki documents the entire project using a reproducible scientific approach. It includes:
+- a detailed summary of the article,
+- the project plan,
+- a description of the bioinformatics methods and tools used,
+- an interpretation of the results obtained,
+- a conclusion on the methodological and biological issues associated with the project.
